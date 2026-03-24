@@ -1,4 +1,4 @@
-# Venous Valve Geometry and Mesh Framework
+# Web-based interface for Venous Valve Modelling
 
 A web-based parametric framework for generating venous valve geometries, performing 2D mesh generation, and enabling 3D visualization and STL export. The tool is designed to support geometry creation for computational fluid dynamics (CFD), fluid–structure interaction (FSI), and microfluidic lab-on-chip studies.
 
